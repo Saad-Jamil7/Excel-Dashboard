@@ -1,70 +1,70 @@
-Supermarket Sales Analysis
-📊 Dataset Overview
-This repository contains analysis of supermarket sales data from January to March 2019 across three branches in Myanmar (Yangon, Mandalay, Naypyitaw). The dataset includes 405 transactions with detailed customer and product information.
+# 📊 SuperSale Retail Performance Dashboard
 
-📁 Files
-supermarket_sales_-_Sheet1.xlsx - Original Excel file with two sheets:
+An **interactive retail analytics dashboard** built entirely in Excel, analyzing supermarket sales across three branches in Myanmar (Yangon, Mandalay, Naypyitaw) from January–March 2019.
 
-Pivot Sheet: Summary statistics and KPIs
+---
 
-Raw Data: 405 transaction records with 22+ columns
+## 🚀 Project Overview
 
-🔑 Key Features
-Total Revenue: $322,966.75
+Store managers had no quick way to compare branch performance, category profitability, or shopping-time patterns without manually rebuilding pivot tables for every question. This project turns 405 raw transaction records into a live, filterable dashboard — click a slicer instead of re-running a report.
 
-Time Period: Jan-Mar 2019
+**Raw Transactions → Pivot Tables → Interactive Excel Dashboard → Branch & Category Insights**
 
-Locations: 3 cities in Myanmar
+---
 
-Transaction Count: 405 records
+## 🛠 Tools & Technologies
 
-Product Lines: 6 categories (Food & Beverages, Sports & Travel, etc.)
+* **Microsoft Excel** 
+* **Dataset** – Supermarket sales transactions, Jan–Mar 2019, Myanmar
 
-🛠️ Technologies Used
+---
 
-Excel for initial data exploration
+## 🗂 Dataset Description
 
-📈 Analysis Performed
-Revenue Analysis - Monthly trends, branch performance
+* **405 transactions** across **3 branches** (Yangon, Mandalay, Naypyitaw)
+* **6 product lines**: Food & Beverages, Sports & Travel, and others
+* 22+ columns covering customer type, gender, payment method, unit price, quantity, tax, rating, and date/time
+* Clean, structured data — no missing values; fixed 5% tax rate; consistent 4.76% gross margin
 
-Customer Insights - Member vs. Normal, gender-based spending
+---
 
-Product Analysis - Best-selling categories, profitability
+## 📈 Analysis Performed
 
-Time Analysis - Peak shopping hours, day-of-week patterns
+* **Revenue Analysis** – monthly trends, branch-level performance
+* **Customer Insights** – Member vs. Normal customers, gender-based spending patterns
+* **Product Analysis** – best-selling categories, profitability by line
+* **Time Analysis** – peak shopping hours, day-of-week patterns
+* **Payment Analysis** – method preferences and trends
 
-Payment Analysis - Method preferences and trends
+---
 
+## 💡 Key Insights
 
-📊 Sample Insights
-Highest Revenue Month: January ($116,291.87)
+* **Total Revenue:** $322,966.75
+* **Highest Revenue Month:** January ($116,291.87)
+* **Top Product Line:** Food & Beverages ($56,144.84)
+* **Most Popular Payment Method:** Cash (34.7% of transactions)
+* **Average Customer Rating:** 7.0 / 10
 
-Most Popular Payment: Cash (34.7% of transactions)
+---
 
-Top Product Line: Food & Beverages ($56,144.84)
+## 🎨 Dashboard Features
 
-Average Customer Rating: 7.0/10
+* Pivot-table-driven KPI summary sheet
+* [Dynamic slicers and timelines for real-time filtering by branch/category ]
 
-🎯 Use Cases
-Retail analytics and sales forecasting
+---
 
-Customer behavior analysis
+## 🎯 Use Cases
 
-Inventory optimization
+* Retail analytics and sales forecasting
+* Customer behavior analysis
+* Inventory optimization
+* Business intelligence reporting
 
-Market basket analysis
+---
 
-Business intelligence dashboards
+## 👤 Author
 
-📝 Notes
-Dataset contains clean, structured data with no missing values
-
-Includes derived time-based features (hour, weekday, month)
-
-Fixed 5% tax rate across all transactions
-
-Gross margin percentage is consistent (4.76%)
-
-*Data Source: Supermarket Sales Dataset (Jan-Mar 2019, Myanmar)*
-Last Updated: 2024
-
+**Saad Jamil**
+Aspiring Data Analyst | SQL | Power BI | Excel | Data Analytics
